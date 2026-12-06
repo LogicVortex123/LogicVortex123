@@ -55,6 +55,24 @@ One account, one backend: calm pet records on your phone or in the browser.
 </td>
 <td width="50%" valign="top">
 
+### [📜 BIS Standards Navigator](https://github.com/LogicVortex123/BIS)
+Smart India Hackathon 2026 (SIH26107): an evidence-first search system for Indian Standards that never cites a standard or clause it can't back up.
+
+`TypeScript` · Hybrid retrieval · ML reranking
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🌀 PULLI](https://github.com/LogicVortex123/pulli_kolam)
+Computational study of South Indian *Pulli Kolam* patterns: turns one-stroke drawings into graphs, measures symmetry and motifs, and validates single-stroke correctness.
+
+`Python` · Graphs · Pattern analysis
+
+</td>
+<td width="50%" valign="top">
+
 ### [🏥 PracticeBridge](https://github.com/LogicVortex123/Ricoz-Healthcare-Brokerage)
 Internship project: a brokerage for dental, veterinary and medical practice transitions, with listings, admin review and buyer inquiries.
 
