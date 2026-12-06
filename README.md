@@ -108,6 +108,13 @@ style="border-radius:20px; object-fit:cover;"
 
 ---
 
+## 📊 GitHub Stats
+<p align="center">
+<img src="https://raw.githubusercontent.com/LogicVortex123/LogicVortex123/main/github-metrics.svg" alt="GitHub metrics" />
+</p>
+
+---
+
 ## ⚡ Fun Fact
 
 ```javascript
@@ -117,3 +124,4 @@ while(!success){
     improve();
     repeat();
 }
+```
